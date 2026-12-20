@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 222" width="960" height="222" role="img" aria-labelledby="name description">
-<title id="name">Vom Messwert zur Energiesparaktion</title>
-<desc id="description">ProxSaver liest CPU, Traffic und Schutz-IP. Nach dem Leerlauffenster und der Karenzzeit wird je nach Modus simuliert oder geschaltet.</desc>
+<title id="name">How ProxSaver detects idle guests</title>
+<desc id="description">ProxSaver checks CPU, traffic and workstation availability before simulating or performing a scheduled power action.</desc>
 <defs>
  <linearGradient id="bg" x2="1" y2=".6"><stop stop-color="#122434"/><stop offset="1" stop-color="#09121f"/></linearGradient>
  <pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#93b9df" opacity=".14"/></pattern>
@@ -34,6 +34,6 @@ text{font-family:system-ui,sans-serif;fill:#eff6fc;text-anchor:middle;font-weigh
  <path d="M480 60v14l11 6" stroke="#baddff"/>
 </g>
 <g class="moon"><path d="M802 48a26 26 0 1 0 24 33 23 23 0 0 1-24-33" fill="#c1b2ff"/><path d="m818 47 2 7 7 2-7 2-2 7-2-7-7-2 7-2Z" fill="#e1dcff"/></g>
-<text x="160" y="157">Messen</text><text x="480" y="157">Prüfen</text><text x="800" y="157">Energiesparen</text>
-<text class="sub" x="160" y="186">CPU · Traffic · Schutz-IP</text><text class="sub" x="480" y="186">Leerlauf · Karenz · Zeitplan</text><text class="sub" x="800" y="186">Simulation · Shutdown · Pause</text>
+<text x="160" y="157">Measure</text><text x="480" y="157">Evaluate</text><text x="800" y="157">Save energy</text>
+<text class="sub" x="160" y="186">CPU · Traffic · Reachability</text><text class="sub" x="480" y="186">Idle time · Grace period · Schedule</text><text class="sub" x="800" y="186">Dry run · Shutdown · Suspend</text>
 </svg>
