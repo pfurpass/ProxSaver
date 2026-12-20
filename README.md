@@ -1,5 +1,7 @@
 ![ProxSaver — Power management for Proxmox VE](docs/wordmark.svg)
 
+[Explore the 3D rack](https://pfurpass.github.io/ProxSaver/) · [Try a night schedule](https://pfurpass.github.io/ProxSaver/#demo) · [Install](#install-on-a-proxmox-ve-node)
+
 ProxSaver watches selected QEMU virtual machines and LXC containers. It can shut down an idle guest overnight, keep it running while your workstation is reachable, and start it again in the morning.
 
 **New installations start in dry-run mode.** Monitoring is off for every guest until you enable it. Manual actions are also simulated in dry-run mode.
@@ -86,5 +88,9 @@ SQLite stores rules, pending tasks, scheduled wake-ups and the latest 50,000 log
 ## Development
 
 After installing the dependencies in a virtual environment, run the test suite with `python -m unittest discover -s tests -v`.
+
+## Project website
+
+The [project website](https://pfurpass.github.io/ProxSaver/) is static. Open `docs/index.html` in a browser to preview the 3D model and simulator locally. Both run without an API token or a connection to Proxmox. To publish changes, copy `docs/index.html`, `docs/site/` and `docs/.nojekyll` to the root of the `gh-pages` branch. The dashboard and installer are independent of the website.
 
 [MIT License](LICENSE)
