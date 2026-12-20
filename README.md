@@ -1,14 +1,10 @@
-<p align="center">
-  <img src="templates/cluster.svg" alt="A moonlit server with active network connections" width="540">
-</p>
-<h1 align="center">ProxSaver</h1>
-<p align="center">Automatic shutdown and suspend for Proxmox VE · Python 3.11+ · MIT</p>
+![ProxSaver — Power management for Proxmox VE](docs/wordmark.svg)
 
 ProxSaver watches selected QEMU virtual machines and LXC containers. It can shut down an idle guest overnight, keep it running while your workstation is reachable, and start it again in the morning.
 
 **New installations start in dry-run mode.** Monitoring is off for every guest until you enable it. Manual actions are also simulated in dry-run mode.
 
-![How ProxSaver evaluates activity and chooses a power action](docs/flow.svg)
+![Example schedule with a 30-minute idle timeout and a 06:00 wake-up](docs/night-shift.svg)
 
 ## Install on a Proxmox VE node
 

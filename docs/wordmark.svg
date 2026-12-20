@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="186" viewBox="0 0 960 186" role="img" aria-labelledby="title">
+<title id="title">ProxSaver — Power management for Proxmox VE</title>
+<style>
+@keyframes settle{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.62)}}
+.signal{animation:settle 5s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.signal{animation:none}}
+</style>
+<rect width="960" height="186" rx="8" fill="#17181a"/>
+<g transform="translate(38 43) scale(1.95)" fill="#ff8044">
+<path d="M1 30 14 5h14q11 0 5 11l-5 8H15l4-7h5l3-5h-9L9 30Z M13 27h9l-2 4h-9Z"/>
+</g>
+<text x="123" y="101" font-family="Helvetica,Arial,sans-serif" font-size="66" font-weight="700" letter-spacing="-3" fill="#f3f2ed">ProxSaver</text>
+<text x="45" y="141" font-family="Helvetica,Arial,sans-serif" font-size="20" fill="#b9bbc0">Power management for Proxmox VE</text>
+<g transform="translate(480 93)" stroke="#ff8044" stroke-width="6">
+<path d="M0-8V8 M12-20V20 M24-11V11 M36-34V34 M48-21V21 M60-49V49 M72-33V33 M84-58V58 M96-27V27 M108-46V46 M120-22V22 M132-37V37 M144-13V13 M156-29V29 M168-18V18 M180-11V11 M192-25V25 M204-15V15 M216-10V10 M228-17V17 M240-8V8 M252-11V11 M264-6V6 M276-5V5" class="signal"/>
+<path stroke-dasharray="6 6" d="M285 0H444"/>
+</g>
+</svg>
